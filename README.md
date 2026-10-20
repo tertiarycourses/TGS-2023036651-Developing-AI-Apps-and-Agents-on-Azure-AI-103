@@ -7,10 +7,8 @@ A two-day WSQ course on building, evaluating, and operating Azure AI apps and ag
 | Course code | `TGS-2023036651` |
 | Programme | WSQ |
 | Duration | 2 days / 16 hours, including assessment |
-| Registration | [View the TGS-2023036651 course page](https://www.tertiarycourses.com.sg/wsq-microsoft-certified-azure-ai-engineer-associate-ai-102-training.html) |
-| Funding | The linked TGS-2023036651 page lists up to 70% funding, subject to eligibility and current terms. |
-
-The registration page still displays the former AI-102 title. Confirm the AI-103 title with the provider when registering.
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-developing-ai-apps-and-agents-on-azure-ai-103.html) |
+| Funding | Up to 70% WSQ course-fee funding for eligible learners. Eligibility and terms apply — see the course page. |
 
 ## About the course
 
